@@ -90,7 +90,7 @@ FOOTER = f'''</main>
     <div>
       <h4>Contacto</h4>
       <a href="#" data-wa>WhatsApp</a>
-      <a href="#" data-email>visibleuy@gmail.com</a>
+      <a href="#" data-email>visibleuy.uy@gmail.com</a>
       <span>Paso de la Arena y alrededores, Montevideo</span>
     </div>
     <div class="legal">© <span id="anio">2026</span> VisibleUY. Hecho en Uruguay.</div>
@@ -332,7 +332,7 @@ contacto = head("Contacto | Asesoría gratuita | VisibleUY",
       <div class="tarjeta opcion reveal">{ic("casa","amarillo")}<h3>Visita presencial</h3><p>Vamos a tu local sin costo, en Paso de la Arena y barrios cercanos.</p><a href="#formulario" class="btn btn-secundario">Agendar visita</a></div>
     </div>
 
-    <form id="form-contacto" class="formulario reveal" method="POST" action="https://formsubmit.co/visibleuy@gmail.com">
+    <form id="form-contacto" class="formulario reveal" method="POST" action="https://formsubmit.co/visibleuy.uy@gmail.com">
       <h2 id="formulario">Contanos de tu negocio</h2>
       <input type="hidden" name="_subject" value="Nueva solicitud de asesoría - VisibleUY">
       <input type="hidden" name="_template" value="table">

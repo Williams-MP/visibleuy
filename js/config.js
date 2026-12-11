@@ -4,5 +4,5 @@ window.VISIBLEUY = {
   whatsapp: "59893400292",
   whatsappMensaje: "Hola, quiero la asesoría gratuita para mi negocio.",
   // Email donde llegan los formularios
-  email: "visibleuy@gmail.com"
+  email: "visibleuy.uy@gmail.com"
 };
