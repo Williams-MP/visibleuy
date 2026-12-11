@@ -291,7 +291,7 @@ nosotros = head("Sobre nosotros | VisibleUY",
     </div>
     <div class="reveal">
       <!-- PENDIENTE: nombre de la dueña -->
-      <p style="font-size:1.15rem">Soy <strong>[Nombre]</strong>, vecina de Paso de la Arena. Creé VisibleUY porque vi muchos comercios de la zona con buenos productos y buena atención, pero invisibles en Google.</p>
+      <p style="font-size:1.15rem">Soy <strong>Adriana</strong>, vecina de Paso de la Arena. Creé VisibleUY porque vi muchos comercios de la zona con buenos productos y buena atención, pero invisibles en Google.</p>
       <p>Mi trabajo es que la gente que busca lo que vos ofrecés te encuentre, te llame y llegue a tu puerta.</p>
       <p>Trabajo de forma cercana y personal: te visito, te explico todo en palabras simples y te muestro los resultados. Nada de contratos raros ni letra chica.</p>
       <a href="contacto.html" class="btn btn-principal">Hablemos</a>
