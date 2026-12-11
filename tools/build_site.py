@@ -48,7 +48,7 @@ def head(title, desc, canonical):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=2">
+<link rel="stylesheet" href="css/styles.css?v=3">
 </head>
 <body>
 '''
@@ -93,7 +93,7 @@ FOOTER = f'''</main>
       <a href="#" data-email>visibleuy.uy@gmail.com</a>
       <span>Paso de la Arena y alrededores, Montevideo</span>
     </div>
-    <div class="legal">© <span id="anio">2026</span> VisibleUY. Hecho en Uruguay.</div>
+    <div class="legal">© <span id="anio">2026</span> VisibleUY. Hecho en Uruguay. · <a href="privacidad.html" style="display:inline">Política de privacidad</a></div>
   </div>
 </footer>
 <a href="#" class="wa-flotante" data-wa aria-label="Escribinos por WhatsApp">{WA_SVG}</a>
@@ -348,8 +348,8 @@ contacto = head("Contacto | Asesoría gratuita | VisibleUY",
           <select id="modo" name="Preferencia"><option>WhatsApp</option><option>Llamada</option><option>Visita presencial</option></select></div>
         <div class="campo ancho"><label for="msg">Mensaje (opcional)</label><textarea id="msg" name="Mensaje" rows="4"></textarea></div>
       </div>
+      <label class="consentimiento"><input type="checkbox" name="Acepta privacidad" value="Sí" required> Acepto que VisibleUY use mis datos para responder esta consulta, según la <a href="privacidad.html">Política de privacidad</a>.</label>
       <button type="submit" class="btn btn-principal">Enviar y pedir asesoría</button>
-      <p class="nota">Usamos tus datos solo para contactarte por esta consulta.</p>
     </form>
   </div>
 </section>
@@ -379,7 +379,63 @@ gracias = head("¡Gracias! | VisibleUY", "Recibimos tu solicitud.", "gracias.htm
 </section>
 ''' + FOOTER
 
+privacidad = head("Política de privacidad | VisibleUY",
+                  "Cómo VisibleUY trata los datos personales que recibe por su web, según la Ley 18.331 de Uruguay.",
+                  "privacidad.html") + header("") + f'''
+<section class="pag-cabecera">
+  <div class="contenedor">
+    <h1>Política de privacidad</h1>
+    <p>Última actualización: 11 de diciembre de 2026</p>
+  </div>
+</section>
+<section class="seccion">
+  <div class="contenedor texto-legal">
+    <p>En VisibleUY cuidamos tus datos personales y los tratamos según la Ley N° 18.331 de Protección de Datos Personales de Uruguay y su reglamentación.</p>
+
+    <h2>Quién es responsable de tus datos</h2>
+    <p>El responsable es Adriana, titular de VisibleUY, con domicilio en Montevideo, Uruguay. Podés escribirnos a <a href="#" data-email>visibleuy.uy@gmail.com</a> o por <a href="#" data-wa>WhatsApp</a>.</p>
+
+    <h2>Qué datos recogemos</h2>
+    <p>Solo los que nos das voluntariamente en el formulario de contacto o por WhatsApp: nombre, nombre y rubro de tu negocio, barrio, teléfono, si tenés ficha en Google Maps, cómo preferís la asesoría y tu mensaje.</p>
+    <p>Esta web no usa cookies propias de seguimiento ni herramientas de publicidad.</p>
+
+    <h2>Para qué los usamos</h2>
+    <ul>
+      <li>Responder tu consulta y coordinar la asesoría gratuita.</li>
+      <li>Prepararte una propuesta si la pedís.</li>
+      <li>Si sos cliente, prestarte el servicio contratado.</li>
+    </ul>
+    <p>No vendemos ni cedemos tus datos a terceros, y no te mandamos publicidad sin tu permiso.</p>
+
+    <h2>Base legal y datos obligatorios</h2>
+    <p>Tratamos tus datos con tu consentimiento, que nos das al marcar la casilla del formulario o al escribirnos. Nombre, negocio y teléfono son necesarios para poder contactarte; el resto es opcional. Si no los das, no podremos responder tu consulta.</p>
+
+    <h2>Quién más puede verlos</h2>
+    <p>Para funcionar usamos servicios de terceros que procesan los datos por cuenta nuestra: FormSubmit (envía el formulario por email), Google (correo Gmail) y WhatsApp. Algunos de estos servicios guardan la información en servidores fuera de Uruguay. Fuera de eso, solo los compartiríamos si una ley o una autoridad competente lo exige.</p>
+
+    <h2>Cuánto tiempo los guardamos</h2>
+    <p>Mientras dure la consulta o la relación comercial, y luego hasta 2 años, salvo que nos pidas borrarlos antes o la ley exija guardarlos más tiempo.</p>
+
+    <h2>Tus derechos</h2>
+    <p>Podés pedir en cualquier momento, sin costo:</p>
+    <ul>
+      <li><strong>Acceso:</strong> saber qué datos tuyos tenemos.</li>
+      <li><strong>Rectificación y actualización:</strong> corregir datos incorrectos o desactualizados.</li>
+      <li><strong>Supresión:</strong> que borremos tus datos.</li>
+      <li><strong>Oposición:</strong> que dejemos de usarlos para algún fin.</li>
+    </ul>
+    <p>Escribinos a <a href="#" data-email>visibleuy.uy@gmail.com</a> indicando tu nombre y lo que pedís. Te respondemos dentro de los plazos que fija la ley. Si no quedás conforme, podés recurrir a la <a href="https://www.gub.uy/unidad-reguladora-control-datos-personales/" target="_blank" rel="noopener">Unidad Reguladora y de Control de Datos Personales (URCDP)</a>.</p>
+
+    <h2>Seguridad</h2>
+    <p>La web funciona con conexión segura (HTTPS) y el acceso a los datos está limitado a quien atiende tu consulta.</p>
+
+    <h2>Cambios</h2>
+    <p>Si cambiamos esta política, publicaremos la nueva versión en esta página con su fecha.</p>
+  </div>
+</section>
+''' + FOOTER
+
 for name, html in {"index.html": inicio, "servicios.html": servicios, "nosotros.html": nosotros,
-                   "contacto.html": contacto, "gracias.html": gracias}.items():
+                   "contacto.html": contacto, "gracias.html": gracias, "privacidad.html": privacidad}.items():
     (OUT / name).write_text(html, encoding="utf-8")
 print("ok")
