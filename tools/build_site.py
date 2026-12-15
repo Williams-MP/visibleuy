@@ -343,13 +343,14 @@ contacto = head("Contacto | Asesoría gratuita | VisibleUY",
         <div class="campo"><label for="rubro">Rubro</label><input id="rubro" name="Rubro" placeholder="Ej.: peluquería, almacén, taller"></div>
         <div class="campo"><label for="barrio">Barrio</label><input id="barrio" name="Barrio"></div>
         <div class="campo"><label for="tel">Teléfono o WhatsApp</label><input id="tel" name="Telefono" type="tel" required autocomplete="tel"></div>
+        <div class="campo"><label for="email">Email (opcional)</label><input id="email" name="email" type="email" autocomplete="email" placeholder="tu@email.com"></div>
         <div class="campo"><label for="ficha">¿Ya tenés ficha en Google Maps?</label>
           <select id="ficha" name="Tiene ficha"><option>No sé</option><option>Sí</option><option>No</option></select></div>
-        <div class="campo ancho"><label for="modo">¿Cómo preferís la asesoría?</label>
-          <select id="modo" name="Preferencia"><option>WhatsApp</option><option>Llamada</option><option>Visita presencial</option></select></div>
+        <div class="campo"><label for="modo">¿Cómo preferís la asesoría?</label>
+          <select id="modo" name="Preferencia"><option>WhatsApp</option><option>Llamada</option><option>Email</option><option>Visita presencial</option></select></div>
         <div class="campo ancho"><label for="msg">Mensaje (opcional)</label><textarea id="msg" name="Mensaje" rows="4"></textarea></div>
       </div>
-      <label class="consentimiento"><input type="checkbox" name="Acepta privacidad" value="Sí" required> Acepto que VisibleUY use mis datos para responder esta consulta, según la <a href="privacidad.html">Política de privacidad</a>.</label>
+      <label class="consentimiento"><input type="checkbox" name="Acepta privacidad" value="Sí" required> <span>Acepto que VisibleUY use mis datos para responder esta consulta, según la <a href="privacidad.html">Política de privacidad</a>.</span></label>
       <button type="submit" class="btn btn-principal">Enviar y pedir asesoría</button>
     </form>
   </div>
@@ -397,7 +398,7 @@ privacidad = head("Política de privacidad | VisibleUY",
     <p>El responsable es Adriana, titular de VisibleUY, con domicilio en Montevideo, Uruguay. Podés escribirnos a <a href="#" data-email>visibleuy.uy@gmail.com</a> o por <a href="#" data-wa>WhatsApp</a>.</p>
 
     <h2>Qué datos recogemos</h2>
-    <p>Solo los que nos das voluntariamente en el formulario de contacto o por WhatsApp: nombre, nombre y rubro de tu negocio, barrio, teléfono, si tenés ficha en Google Maps, cómo preferís la asesoría y tu mensaje.</p>
+    <p>Solo los que nos das voluntariamente en el formulario de contacto o por WhatsApp: nombre, nombre y rubro de tu negocio, barrio, teléfono, email (si lo das), si tenés ficha en Google Maps, cómo preferís la asesoría y tu mensaje.</p>
     <p>Esta web no usa cookies de seguimiento ni herramientas de publicidad. Para saber cuántas personas la visitan usamos Cloudflare Web Analytics, que cuenta visitas de forma agregada y anónima, sin cookies y sin identificar a cada visitante.</p>
 
     <h2>Para qué los usamos</h2>

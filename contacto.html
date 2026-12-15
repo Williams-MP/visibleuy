@@ -60,13 +60,14 @@
         <div class="campo"><label for="rubro">Rubro</label><input id="rubro" name="Rubro" placeholder="Ej.: peluquería, almacén, taller"></div>
         <div class="campo"><label for="barrio">Barrio</label><input id="barrio" name="Barrio"></div>
         <div class="campo"><label for="tel">Teléfono o WhatsApp</label><input id="tel" name="Telefono" type="tel" required autocomplete="tel"></div>
+        <div class="campo"><label for="email">Email (opcional)</label><input id="email" name="email" type="email" autocomplete="email" placeholder="tu@email.com"></div>
         <div class="campo"><label for="ficha">¿Ya tenés ficha en Google Maps?</label>
           <select id="ficha" name="Tiene ficha"><option>No sé</option><option>Sí</option><option>No</option></select></div>
-        <div class="campo ancho"><label for="modo">¿Cómo preferís la asesoría?</label>
-          <select id="modo" name="Preferencia"><option>WhatsApp</option><option>Llamada</option><option>Visita presencial</option></select></div>
+        <div class="campo"><label for="modo">¿Cómo preferís la asesoría?</label>
+          <select id="modo" name="Preferencia"><option>WhatsApp</option><option>Llamada</option><option>Email</option><option>Visita presencial</option></select></div>
         <div class="campo ancho"><label for="msg">Mensaje (opcional)</label><textarea id="msg" name="Mensaje" rows="4"></textarea></div>
       </div>
-      <label class="consentimiento"><input type="checkbox" name="Acepta privacidad" value="Sí" required> Acepto que VisibleUY use mis datos para responder esta consulta, según la <a href="privacidad.html">Política de privacidad</a>.</label>
+      <label class="consentimiento"><input type="checkbox" name="Acepta privacidad" value="Sí" required> <span>Acepto que VisibleUY use mis datos para responder esta consulta, según la <a href="privacidad.html">Política de privacidad</a>.</span></label>
       <button type="submit" class="btn btn-principal">Enviar y pedir asesoría</button>
     </form>
   </div>
