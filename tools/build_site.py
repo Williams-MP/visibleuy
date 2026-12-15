@@ -99,6 +99,7 @@ FOOTER = f'''</main>
 <a href="#" class="wa-flotante" data-wa aria-label="Escribinos por WhatsApp">{WA_SVG}</a>
 <script src="js/config.js"></script>
 <script src="js/main.js"></script>
+<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token": "e0abf9e5b50d48aabd1204b0b3fe528b"}}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
 '''
@@ -385,7 +386,7 @@ privacidad = head("Política de privacidad | VisibleUY",
 <section class="pag-cabecera">
   <div class="contenedor">
     <h1>Política de privacidad</h1>
-    <p>Última actualización: 11 de diciembre de 2026</p>
+    <p>Última actualización: 15 de diciembre de 2026</p>
   </div>
 </section>
 <section class="seccion">
@@ -397,7 +398,7 @@ privacidad = head("Política de privacidad | VisibleUY",
 
     <h2>Qué datos recogemos</h2>
     <p>Solo los que nos das voluntariamente en el formulario de contacto o por WhatsApp: nombre, nombre y rubro de tu negocio, barrio, teléfono, si tenés ficha en Google Maps, cómo preferís la asesoría y tu mensaje.</p>
-    <p>Esta web no usa cookies propias de seguimiento ni herramientas de publicidad.</p>
+    <p>Esta web no usa cookies de seguimiento ni herramientas de publicidad. Para saber cuántas personas la visitan usamos Cloudflare Web Analytics, que cuenta visitas de forma agregada y anónima, sin cookies y sin identificar a cada visitante.</p>
 
     <h2>Para qué los usamos</h2>
     <ul>
@@ -411,7 +412,7 @@ privacidad = head("Política de privacidad | VisibleUY",
     <p>Tratamos tus datos con tu consentimiento, que nos das al marcar la casilla del formulario o al escribirnos. Nombre, negocio y teléfono son necesarios para poder contactarte; el resto es opcional. Si no los das, no podremos responder tu consulta.</p>
 
     <h2>Quién más puede verlos</h2>
-    <p>Para funcionar usamos servicios de terceros que procesan los datos por cuenta nuestra: FormSubmit (envía el formulario por email), Google (correo Gmail) y WhatsApp. Algunos de estos servicios guardan la información en servidores fuera de Uruguay. Fuera de eso, solo los compartiríamos si una ley o una autoridad competente lo exige.</p>
+    <p>Para funcionar usamos servicios de terceros que procesan los datos por cuenta nuestra: FormSubmit (envía el formulario por email), Cloudflare (estadísticas anónimas de visitas), Google (correo Gmail) y WhatsApp. Algunos de estos servicios guardan la información en servidores fuera de Uruguay. Fuera de eso, solo los compartiríamos si una ley o una autoridad competente lo exige.</p>
 
     <h2>Cuánto tiempo los guardamos</h2>
     <p>Mientras dure la consulta o la relación comercial, y luego hasta 2 años, salvo que nos pidas borrarlos antes o la ley exija guardarlos más tiempo.</p>
