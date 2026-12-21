@@ -8,7 +8,7 @@
     a.href = "mailto:" + c.email; a.textContent = c.email;
   });
   var form = document.getElementById("form-contacto");
-  if (form) form.action = "https://formsubmit.co/" + c.email;
+  if (form && c.formAlias) form.action = "https://formsubmit.co/" + c.formAlias;
 
   // Menú móvil
   var btn = document.querySelector(".nav-toggle");

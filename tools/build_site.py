@@ -331,7 +331,7 @@ contacto = head("Contacto | Asesoría gratuita | VisibleUY",
       <div class="tarjeta opcion reveal">{ic("casa","amarillo")}<h3>Visita presencial</h3><p>Vamos a tu local sin costo, en Paso de la Arena y barrios cercanos.</p><a href="#formulario" class="btn btn-secundario">Agendar visita</a></div>
     </div>
 
-    <form id="form-contacto" class="formulario reveal" method="POST" action="https://formsubmit.co/visibleuy.uy@gmail.com">
+    <form id="form-contacto" class="formulario reveal" method="POST" action="https://formsubmit.co/642537b3163ddf753f114cb964a32da3">
       <h2 id="formulario">Contanos de tu negocio</h2>
       <input type="hidden" name="_subject" value="Nueva solicitud de asesoría - VisibleUY">
       <input type="hidden" name="_template" value="table">
